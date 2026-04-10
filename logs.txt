@@ -1,0 +1,8 @@
+Your Conversation Log 
+You: hi
+AI: Hi! How can I help you today?
+You: what is my name
+AI: I'm sorry, but as an AI, I don't have access to your personal information, including your name. I don't retain details about who you are from past conversations or have any way of knowing your identity.
+
+If you'd like me to refer to you by a specific name during our chat, feel free to tell me!
+End of Conversation

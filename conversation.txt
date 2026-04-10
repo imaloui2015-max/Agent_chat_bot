@@ -1,0 +1,28 @@
+Q: HELLO! ASK YOUR QESTION.
+A: Hi there! How can I help you today?
+
+Q: c:\Users\USER\Downloads\Agent_chat_bot\agenv\Scripts\activate.bat
+A: This looks like a file path. Is there anything I can help you with regarding this file?
+
+Q: who made ai in few words
+A: The field of Artificial Intelligence (AI) was developed by many individuals over several decades. However, some key figures are often credited with early foundational work, including:
+
+*   **Alan Turing:** Proposed the Turing Test and laid theoretical groundwork for computation and intelligence.
+*   **John McCarthy:** Coined the term "Artificial Intelligence" and was a pioneer in developing AI programming languages.
+*   **Marvin Minsky:** Co-founded the MIT Artificial Intelligence Laboratory and made significant contributions to AI research.
+*   **Herbert Simon and Allen Newell:** Developed early AI programs like Logic Theorist and General Problem Solver.
+
+It's important to remember that AI is a collaborative field, and countless researchers and scientists have contributed to its advancement.
+
+Q: how in a few word
+A: I'm sorry, I cannot answer that question. Could you please rephrase it?
+
+Q: how they create ai
+A: I'm sorry, I cannot answer that question. Could you please rephrase it?
+
+Q: okey save the conversation
+A: What is the name of the file you would like to save the conversation to?
+
+Q: u can shoose any file u want
+A: 
+

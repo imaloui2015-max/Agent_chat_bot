@@ -1,0 +1,100 @@
+[2026-03-21 17:32:07] HUMAN_MESSAGE: c:\Users\USER\Downloads\Agent_chat_bot\agenv\Scripts\activate
+--------------------------------------------------
+[2026-03-21 17:33:17] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 17:33:25] HUMAN_MESSAGE: j
+--------------------------------------------------
+[2026-03-21 17:42:09] HUMAN_MESSAGE: j
+--------------------------------------------------
+[2026-03-21 17:49:47] HUMAN_MESSAGE: c:\Users\USER\Downloads\Agent_chat_bot\agenv\Scripts\activate
+--------------------------------------------------
+[2026-03-21 17:50:33] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 17:51:16] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 17:53:02] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 17:56:35] HUMAN_MESSAGE: c:\Users\USER\Downloads\Agent_chat_bot\agenv\Scripts\activate.bat
+--------------------------------------------------
+[2026-03-21 17:57:39] HUMAN_MESSAGE: c:/Users/USER/Downloads/Agent_chat_bot/agenv/Scripts/python.exe c:/Users/USER/Downloads/Agent_chat_bot/chat_bot.py
+--------------------------------------------------
+[2026-03-21 17:58:57] HUMAN_MESSAGE: c:\Users\USER\Downloads\Agent_chat_bot\agenv\Scripts\activate.bat
+--------------------------------------------------
+[2026-03-21 17:59:33] HUMAN_MESSAGE: c:/Users/USER/Downloads/Agent_chat_bot/agenv/Scripts/python.exe c:/Users/USER/Downloads/Agent_chat_bot/chat_bot.py
+--------------------------------------------------
+[2026-03-21 18:00:15] HUMAN_MESSAGE: c:\Users\USER\Downloads\Agent_chat_bot\agenv\Scripts\activate
+--------------------------------------------------
+[2026-03-21 18:01:19] HUMAN_MESSAGE: c:\Users\USER\Downloads\Agent_chat_bot\agenv\Scripts\activate
+--------------------------------------------------
+[2026-03-21 18:04:34] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 18:08:11] HUMAN_MESSAGE: c:/Users/USER/Downloads/Agent_chat_bot/agenv/Scripts/python.exe c:/Users/USER/Downloads/Agent_chat_bot/models.py
+--------------------------------------------------
+[2026-03-21 18:18:18] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 18:19:00] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 21:00:41] HUMAN_MESSAGE: c:/Users/USER/Downloads/Agent_chat_bot/agenv/Scripts/python.exe c:/Users/USER/Downloads/Agent_chat_bot/chat_bot.py
+--------------------------------------------------
+[2026-03-21 21:01:19] HUMAN_MESSAGE: c:\Users\USER\Downloads\Agent_chat_bot\agenv\Scripts\activate
+--------------------------------------------------
+[2026-03-21 21:02:05] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 21:04:03] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 21:05:09] HUMAN_MESSAGE: c:/Users/USER/Downloads/Agent_chat_bot/agenv/Scripts/python.exe c:/Users/USER/Downloads/Agent_chat_bot/chat_bot.py
+--------------------------------------------------
+[2026-03-21 21:08:40] HUMAN_MESSAGE: hi
+--------------------------------------------------
+[2026-03-21 21:08:43] AI_MESSAGE: Hello! How can I help you today?
+--------------------------------------------------
+[2026-03-21 21:08:52] HUMAN_MESSAGE: my name is ayman
+--------------------------------------------------
+[2026-03-21 21:09:44] HUMAN_MESSAGE: my name is ayman
+--------------------------------------------------
+[2026-03-21 21:10:57] HUMAN_MESSAGE: hi i am ayman
+--------------------------------------------------
+[2026-03-21 21:11:01] AI_MESSAGE: Hi Ayman! It's great to meet you.
+
+How can I help you today?
+--------------------------------------------------
+[2026-03-21 21:11:14] HUMAN_MESSAGE: can u tell me a joke
+--------------------------------------------------
+[2026-03-22 13:13:49] HUMAN_MESSAGE: hi my name is ayman
+--------------------------------------------------
+[2026-03-22 13:13:51] AI_MESSAGE: Hi Ayman! Nice to meet you. How can I help you today?
+--------------------------------------------------
+[2026-03-22 13:14:02] HUMAN_MESSAGE: can u tell me a joke
+--------------------------------------------------
+[2026-03-22 13:14:03] AI_MESSAGE: Sure thing, Ayman! Here's one for you:
+
+Why don't scientists trust atoms?
+
+... Because they make up everything!
+
+Hope that brought a smile to your face! 😄
+--------------------------------------------------
+[2026-03-22 13:14:19] HUMAN_MESSAGE: hihh omg thanks
+--------------------------------------------------
+[2026-03-22 13:14:20] AI_MESSAGE: Haha! You're very welcome, Ayman! Glad you liked it!
+
+Do you want to hear another one, or is there something else I can help you with?
+--------------------------------------------------
+[2026-03-22 13:14:41] HUMAN_MESSAGE: yes of course
+--------------------------------------------------
+[2026-03-22 13:14:42] AI_MESSAGE: Alright, here's another one for you, Ayman!
+
+Why did the scarecrow win an award?
+
+... Because he was outstanding in his field!
+
+Hope that one gets another chuckle! 😄
+--------------------------------------------------
+[2026-03-22 13:14:55] HUMAN_MESSAGE: omg that's amazing
+--------------------------------------------------
+[2026-03-22 13:14:56] AI_MESSAGE: Haha! I'm so glad you think so, Ayman! That's fantastic to hear!
+
+You've got great taste in jokes! Would you like to go for a third, or is there anything else I can assist you with today?
+--------------------------------------------------
+[2026-03-24 20:32:00] HUMAN_MESSAGE: hi
+--------------------------------------------------
